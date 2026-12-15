@@ -1,0 +1,6 @@
+{
+  "name": "softly.",
+  "description": "Simple care, lasting confidence. Everyday skincare crafted with gentle, barrier-loving ingredients.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
